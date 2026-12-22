@@ -1,6 +1,6 @@
 Hi, I'm Musa. I'm a CS junior at the University of Illinois Chicago, graduating May 2028.
 
-Before this I interned at Systems Arabia. At UIC I've taken courses in software design (Java), data structures, computer systems, automata, and databases.
+Before this I interned at Systems Arabia. At UIC I've taken Software Design (Java), Data Structures, Systems Programming, Machine Organization, Programming Language Concepts, and Languages & Automata.
 
 Right now I'm rebuilding a Three Card Poker game in Java and doing LeetCode in Java every day. Both will be on this profile.
 
