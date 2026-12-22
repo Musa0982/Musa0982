@@ -1,11 +1,7 @@
-## Hi, I'm Musa 👋
+Hi, I'm Musa. I'm a CS junior at the University of Illinois Chicago, graduating May 2028.
 
-CS junior at the **University of Illinois Chicago** (graduating May 2028).
+Before this I interned at Systems Arabia. At UIC I've taken courses in software design (Java), data structures, computer systems, automata, and databases.
 
-- 💼 Previously interned at **Systems Arabia**
-- 🎓 Coursework: Software Design in Java, Data Structures, Computer Systems, Languages & Automata, Databases
-- 🛠️ Languages: Java · Python · C++ · C · SQL · F#
-- 🃏 Currently building: Three Card Poker in Java, plus daily LeetCode in Java
-- 🎯 Looking for **Summer 2027 SWE internships**
+Right now I'm rebuilding a Three Card Poker game in Java and doing LeetCode in Java every day. Both will be on this profile.
 
-📫 [LinkedIn](https://www.linkedin.com/in/musa-bilal)
+I'm looking for a Summer 2027 software engineering internship. Best way to reach me is [LinkedIn](https://www.linkedin.com/in/musa-bilal).
